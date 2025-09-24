@@ -1,11 +1,5 @@
-//
-//  RecorderAppApp.swift
-//  RecorderApp
-//
-//  Created by pandy song on 2025/9/24.
-//
-
 import SwiftUI
+import Photos
 
 @main
 struct RecorderAppApp: App {
